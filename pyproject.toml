@@ -1,0 +1,31 @@
+[project]
+name = "mobsec_modules_library"
+version = "0.0.1"
+authors = [
+  { name="Stormtrooperroman", email="stormtrooperroman@gmail.com" },
+]
+description = "Library for writing MobSec Modules using Python"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+dependencies = [
+    "redis>=4.0.2",
+    "fastapi>=0.68.0",
+    "uvicorn>=0.15.0"
+
+]
+
+[project.urls]
+Homepage = "https://github.com/Stormtrooperroman/mobsec_modules_library"
+Issues = "https://github.com/Stormtrooperroman/mobsec_modules_library/issues"
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
