@@ -1,6 +1,6 @@
 [project]
 name = "mobsec_modules_library"
-version = "0.0.1"
+version = "0.0.2"
 authors = [
   { name="Stormtrooperroman", email="stormtrooperroman@gmail.com" },
 ]
@@ -15,9 +15,11 @@ license = "MIT"
 license-files = ["LICEN[CS]E*"]
 
 dependencies = [
-    "redis>=4.0.2",
+    "redis>=4.2.0",
     "fastapi>=0.68.0",
-    "uvicorn>=0.15.0"
+    "uvicorn>=0.15.0",
+    "httpx>=0.23.0",
+    "PyYAML>=6.0",
 
 ]
 
